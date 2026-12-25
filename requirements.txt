@@ -1,0 +1,7 @@
+# Tested on Kaggle: Python 3.13, one T4, torch 2.11 + CUDA 13.0 from the Kaggle image.
+# The notebooks install Unsloth themselves; this file is for running them elsewhere.
+unsloth==2026.12.9      # pulls in a matching transformers (5.18.0 when last run), peft, trl and bitsandbytes
+datasets
+pandas
+openpyxl
+scikit-learn

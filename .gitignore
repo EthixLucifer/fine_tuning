@@ -1,0 +1,18 @@
+# model weights live in the Kaggle output, not in git (the adapter is about 6 GB)
+hm_lora_*/
+*.safetensors
+*.bin
+ckpt/
+
+# run outputs
+run_log.txt
+chat_log*.txt
+chat_trace.jsonl
+second_opinion.json
+
+# Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
